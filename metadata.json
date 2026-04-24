@@ -1,0 +1,6 @@
+{
+  "name": "Logic Box Circuit Maker",
+  "description": "An interactive logic gate simulator allowing users to drag and drop AND, OR, NOT, XOR gates, connect them, and visualize boolean logic in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

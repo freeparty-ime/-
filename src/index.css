@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@keyframes dash {
+  from { stroke-dashoffset: 20; }
+  to { stroke-dashoffset: 0; }
+}
+
+.react-flow__edge-path-animated {
+  stroke-dasharray: 6 4;
+  animation: dash 1s linear infinite;
+}
+
+.locked-flow .edge-delete-btn,
+.locked-flow .node-delete-btn {
+  display: none !important;
+}
